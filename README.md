@@ -8,7 +8,12 @@ Sistema web criado para uma terapeuta ocupacional registrar atendimentos e relat
 Participei do desenvolvimento do sistema desde a definição das telas e funcionalidades até a estruturação do banco de dados no Supabase. Também fui responsável pela aplicação das cores e pela construção da identidade visual da terapeuta, contribuindo para criar uma plataforma funcional, organizada e de fácil utilização.
 
 ## Tecnologias
-TypeScript, React (TanStack Start), PostgreSQL.
+
+TypeScript, React (TanStack Start), Tailwind CSS e PostgreSQL.
+
+## Ferramentas
+
+Vite, Supabase e GitHub.
 
 ## Telas
 

@@ -5,12 +5,10 @@ Sistema web criado para uma terapeuta ocupacional registrar atendimentos e relat
 > Os prints abaixo usam dados cobertos ou fictícios. O sistema real não é público.
 
 ## O que eu fiz
-- Defini as telas, as funções e o funcionamento do sistema.
-- Estruturei o banco de dados no Supabase com apoio do Claude e criei o login de acesso.
-- Apliquei as cores e a identidade visual da terapeuta.
+Participei do desenvolvimento do sistema desde a definição das telas e funcionalidades até a estruturação do banco de dados no Supabase. Também fui responsável pela aplicação das cores e pela construção da identidade visual da terapeuta, contribuindo para criar uma plataforma funcional, organizada e de fácil utilização.
 
 ## Tecnologias
-Lovable e Supabase.
+TypeScript, React (TanStack Start), PostgreSQL.
 
 ## Telas
 
